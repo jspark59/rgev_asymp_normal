@@ -1,0 +1,5 @@
+source("rgev_information.R")
+print(c(info1(0.2)[1,1], (1-0.2)^2*gamma(0.6)))
+tab <- asd_table(kvals=c(-0.4,-0.3,-0.2,0,0.2,0.4), rvals=c(1,3,5,7))
+print(tab, digits=4)
+write.csv(tab,"asd_table.csv",row.names=FALSE)
